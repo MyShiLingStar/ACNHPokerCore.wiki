@@ -37,3 +37,17 @@ You might need to restart your PC after the installation.
 ![file](https://user-images.githubusercontent.com/816502/172088223-ca2e6f7e-22d8-47d2-8f7b-d2bfc626f836.png)
 
 You should find the executable file (.exe) inside the folder.
+
+***
+
+## Extra for [USB-botbase]
+
+* You will need to install the libusbK driver by using [Zadig](https://zadig.akeo.ie/)
+1. Turn on your Nintendo Switch and connect it to your PC with a USB cable. (Make sure you are booting the custom firmware.)
+2. Run Zadig and select [Options] > [List All Devices].  
+![Options](https://user-images.githubusercontent.com/816502/172099003-0492fce9-c7af-46a0-9310-254be2f12ae8.png)
+3. Find [Nintendo Switch] on the dropdown menu.
+4. Select [libusbK] then [Replace Driver]/[Install Driver].  
+![Replace](https://user-images.githubusercontent.com/816502/172099325-6dcee7f1-572b-44dd-a1cc-9d9571dce554.png)
+5. Open the [Device Manager] and make sure that [Nintendo Switch] appears under [libusbK USB Devices].  
+![Device Manager](https://user-images.githubusercontent.com/816502/172099694-521da70b-03e9-4b95-9316-6b3bc7ea7e49.png)
