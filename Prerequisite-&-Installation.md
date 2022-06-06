@@ -27,7 +27,8 @@ This indicates sys-botbase or USB-botbase is running.
 ![.NET](https://user-images.githubusercontent.com/816502/172087333-eabf5e59-6c13-4290-82b5-4db2f3657683.png)
 ![Install](https://user-images.githubusercontent.com/816502/172087528-e78c9a6a-0896-4065-8fef-dc526a7d588b.png)
 
-Please make sure it is the **Desktop Runtime** that you are installing.
+Please make sure it is the **Desktop Runtime** that you are installing.  
+You might need to restart your PC after the installation.
 
 ***
 
