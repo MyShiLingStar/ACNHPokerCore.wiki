@@ -1,4 +1,4 @@
-# On your Nintendo Switch :
+# On your Nintendo Switch
 First and foremost,  
 
 *  **You absolutely need a Nintendo Switch that is capable of running unsigned code.**  
@@ -21,7 +21,7 @@ This allows ACNHPokerCore to communicate with your Nintendo Switch. In turn, all
 If the installation is successful, you should see the **Home button** of your connected Joy-Con lights up during the custom firmware boot up.  
 This indicates sys-botbase or USB-botbase is running.
 ***  
-# On your PC :
+# On your PC
 * **You will need to download and install the x64 .NET 5.0 Desktop Runtime from [Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet/5.0/runtime)**
 
 ![.NET](https://user-images.githubusercontent.com/816502/172087333-eabf5e59-6c13-4290-82b5-4db2f3657683.png)
