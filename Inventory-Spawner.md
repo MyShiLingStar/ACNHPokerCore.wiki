@@ -9,7 +9,7 @@ You can search with other languages by changing it with the dropdown menu.
 
 Selecting the item with **[Left mouse button]** will send it to **B) The Spawning & Mode menu**
 
-### A) The Spawning & Mode Menu
+### B) The Spawning & Mode Menu
 The large button at the corner is your currently selected item.  
 Clicking it will process to spawn it to your selected inventory/home storage.  
 
