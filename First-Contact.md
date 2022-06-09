@@ -1,6 +1,6 @@
 # Ready to connect
 The game's title screen is always the best place to start the connection.  
-It is also the best place to test or troubleshoot anything communication problems here.
+It is also the best place to test or troubleshoot any communication problems here.
 
 ![Title](https://user-images.githubusercontent.com/816502/172322103-4dffb9fe-992e-4815-9d3b-1322f9694661.png)
 
