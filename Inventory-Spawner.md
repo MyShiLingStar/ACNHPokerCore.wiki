@@ -64,3 +64,53 @@ Empty the selected inventory.
 Wrapping papers or envelopes setting for wrapping items.  
 You can choose whether or not to retain the wrapped item name by changing the toggle.  
 Mouse right-click in **C) Inventory View** to wrap the selected item.
+
+
+***
+
+### C) Inventory View
+
+`Please be reminded that the inventory view is NOT synchronous in real-time.`  
+`This means any changes you make in-game will NOT be synced to this view.`  
+`If you would like them to be in sync, you will need to activate the "Refresh" toggle in **E) Inventory Control**.`  
+
+This shows the item of the currently selected inventory.  
+Mouse left-click will select the slot for item spawning. And mouse right-click will show the following menu :  
+
+![Right-click](https://user-images.githubusercontent.com/816502/174934724-b9fb8516-8aa5-4dc7-b0f8-fa68ce2c72c2.png)
+
+1. Copy Item  
+Copy the item to the currently selected item. You can then spawn an exact copy by clicking the large spawn button.
+2. Delete Item  
+Delete the item. As you expected. 
+3. Wrap Item [ ! ]  
+This will proceed to warp the item using the wrapping setting **B) The Spawning & Mode Menu**.  
+`Please be reminded that Nintendo has added an exclusive list of wrappable items in one of the updates.`   
+`Wrapping any non-wrappable items will turn them into **tree branch**.`  
+4. Wrap All Items [ ! ]  
+This will proceed to warp every item in the selected inventory.  
+5. Add to Favorite  
+This adds the selected item to your favorite list. Allowing you to easily spawn them again if needed.
+6. Unwrap All Items  
+Unwarp anything that is in the selected inventory. Including those in the present box and envelope.
+
+
+***
+
+### D) Connection & Extra Functionality
+
+![Connect](https://user-images.githubusercontent.com/816502/174937862-3e1f7cbb-ad4a-4ac3-9b1f-bf7037d72c20.png)  
+
+This is the first place you start your connection.  
+The "Gear" button will bring up the **Configuration menu**.  
+The "Connet" button will use sys-botbase to connect. While the "USB" button will use USB-botbase to connect.
+
+![Function](https://user-images.githubusercontent.com/816502/174938323-3f5c8ab3-39d4-459c-8243-e924e61140ba.png)
+
+The other buttons will bring up their respected functionality.  
+For more details, please refer to their respected wiki pages.
+
+
+***
+
+### E) Inventory Control
