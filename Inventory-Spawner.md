@@ -114,3 +114,14 @@ For more details, please refer to their respected wiki pages.
 ***
 
 ### E) Inventory Control
+
+![Drop](https://user-images.githubusercontent.com/816502/174981788-1f982699-a436-437d-b4f0-348b0809f2ab.png)
+
+The drop-down box allows you to switch between all 8 players' inventory, their House storage, and the recycling bin inside Resident Services.  
+
+The "Save" button will save the content of the currently selected inventory into a .nhi file.  
+.nhi file is supported by many other ACNH modding tools.  
+  
+The "Load" button will allow you to select a .nhi file and load it to the currently selected inventory.  
+.nhi file created by other ACNH modding tools should be compatible.  
+But do remember that only the first 40 items will be loaded if the .nhi file contains more than that.
