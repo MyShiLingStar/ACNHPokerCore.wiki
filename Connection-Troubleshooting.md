@@ -40,7 +40,7 @@ Before you start troubleshooting, you should first understand that there are a f
 * `Your Nintendo Switch needs to appear in [Device Manager] when power on and connected.`  
 ![Device Manager](https://user-images.githubusercontent.com/816502/172099694-521da70b-03e9-4b95-9316-6b3bc7ea7e49.png)
 ***
-Here is the most common connection error that you could get :  
+## Here is the most common connection error that you could get :  
   
 ### Unable to establish connection!
 ![Error1](https://user-images.githubusercontent.com/816502/175473083-1f2e5fdc-ff7b-4cab-b74e-e00795bda23a.png)  
