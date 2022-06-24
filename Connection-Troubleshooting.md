@@ -14,7 +14,7 @@ Before you start troubleshooting, you should first understand that there are a f
 * `An open TCP/IP port 6000 for the connection.`
 * `Firewall or antivirus software may block connection on port 6000.`
 * `Hotels' network may also block connection on port 6000.`
-* `If you are unsure, try set up a network with your phone's Hotspot function and connect both your computer and Nintendo Switch to it.`
+* `If you are unsure, try setting up a network with your phone's Hotspot function and connect both your computer and Nintendo Switch to it.`
 
 ### B) Sys-botbase running properly on your Nintendo Switch that is running [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere) customized firmware.  
 
@@ -44,4 +44,10 @@ Before you start troubleshooting, you should first understand that there are a f
   
 ### Unable to establish connection!
 ![Error1](https://user-images.githubusercontent.com/816502/175473083-1f2e5fdc-ff7b-4cab-b74e-e00795bda23a.png)  
-This is a general connection error
+This is a general connection error. It usually means part **A)** is not working.
+
+***
+
+### Where are you, my socket 6000?
+![Error2](https://user-images.githubusercontent.com/816502/175474273-d06792ab-8958-45c8-bf0e-0e0b6bb81adb.png)  
+This is a sys-botbase error. It usually means part **B)** is not working.
