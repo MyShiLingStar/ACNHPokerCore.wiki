@@ -125,3 +125,23 @@ The "Save" button will save the content of the currently selected inventory into
 The "Load" button will allow you to select a .nhi file and load it to the currently selected inventory.  
 .nhi file created by other ACNH modding tools should be compatible.  
 But do remember that only the first 40 items will be loaded if the .nhi file contains more than that.
+
+
+***
+
+### F) More Functionality
+
+Four major functionality buttons are located at the side of the main form.  
+
+![Side menu](https://user-images.githubusercontent.com/816502/175449741-32a173c2-8d99-40ec-b9b1-d11cc579f2bf.png)
+
+1. Inventory  
+The "Inventory Spawner". The first default interface you would see.  
+2. Other  
+The miscellaneous page. Like Turnips price, emotes and other smaller functionality are located here.
+3. Critter  
+The "Critter Spawner". The page allows you to manipulate the in-game critter spawning rate.  
+Gives you an easier time catching rare critters in-game.
+4.  Villager  
+The "Villager Booter". The page allows you to manipulate all villagers living on the island.  
+Allows you to pick and replace your favorite villager.
