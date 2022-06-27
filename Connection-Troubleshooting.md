@@ -31,10 +31,12 @@ Here are a few things needed in order for ACNHPokerCore to work.
 
 * `Boot up your Nintendo Switch with custom firmware`
 * `Have the "Home" button of your connected Joy-Con light up indicating that USB-botbase is running.`  
+
 ![LED](https://user-images.githubusercontent.com/816502/172078166-d21caa5a-c50e-47ed-acae-18e970f88a94.gif)
 
 ### E) A correct libusbK driver is installed on your computer.
 * `Your Nintendo Switch needs to appear in [Device Manager] when power on and connected.`  
+
 ![Device Manager](https://user-images.githubusercontent.com/816502/172099694-521da70b-03e9-4b95-9316-6b3bc7ea7e49.png)
 ***
 ## Here is the most common connection error that you could get :  
