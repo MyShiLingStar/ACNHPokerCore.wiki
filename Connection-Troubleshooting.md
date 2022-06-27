@@ -41,7 +41,7 @@ Here are a few things needed in order for ACNHPokerCore to work.
 ![Device Manager](https://user-images.githubusercontent.com/816502/172099694-521da70b-03e9-4b95-9316-6b3bc7ea7e49.png)
 ***
 
-## Here is the most common connection error that you could get :  
+## Here are the most common connection errors that you could get :  
   
 ### Unable to establish connection!
 ![Error1](https://user-images.githubusercontent.com/816502/175473083-1f2e5fdc-ff7b-4cab-b74e-e00795bda23a.png)  
@@ -111,3 +111,8 @@ Here are the things that you should check first:
 
 * The game just received a new update. (Extremely unlikely)  
 `Please be patient while I will try to update the application to support the new game version.`
+
+***
+
+Receive some other error? Please open an issue with the error message attached. Preferably a screenshot.  
+I will try my best to respond to you when I am free.  
