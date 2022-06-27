@@ -114,5 +114,6 @@ Here are the things that you should check first:
 
 ***
 
-Receive some other error? Please open an issue with the error message attached. Preferably a screenshot.  
+Receive some other error? Please open an issue with the error message attached.  
+Preferably with a screenshot and a detailed description of what you are doing.  
 I will try my best to respond to you when I am free.  
