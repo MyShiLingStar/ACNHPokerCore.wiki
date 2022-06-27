@@ -46,8 +46,45 @@ Before you start troubleshooting, you should first understand that there are a f
 ![Error1](https://user-images.githubusercontent.com/816502/175473083-1f2e5fdc-ff7b-4cab-b74e-e00795bda23a.png)  
 This is a general connection error. It usually means part **A)** is not working.
 
+Here are the things that you should check first:  
+* The IP address of your Nintendo Switch might be wrong.  
+`You might have typed it wrong. Or the IP address has changed and you are unaware of it.`  
+
+![IP](https://user-images.githubusercontent.com/816502/172324094-795d7a00-1ea6-41b5-94b2-201e593a19bd.png)
+* You Nintendo Switch and computer are NOT on the same network.  
+`This might happen if your location has multiple access points.`  
+`Try redo all the wireless connection setting on both your Switch and computer. Make sure they are connecting to the same access point.`  
+
+* If you are on a vacation and using your Hotel's wifi network, they might have blocked the connection.  
+`You could set up your own wifi hotspot using your phone and connect both your Nintendo Switch and computer to it.`
+
+* Your firewall or antivirus software might have blocked the connection.  
+`Please try disabling them. Or look for a white-list or exclusion setting and add ACNHPokerCore to it.`
+
 ***
 
 ### Where are you, my socket 6000?
 ![Error2](https://user-images.githubusercontent.com/816502/175474273-d06792ab-8958-45c8-bf0e-0e0b6bb81adb.png)  
 This is a sys-botbase error. It usually means part **B)** is not working.
+
+Here are the things that you should check first:  
+* Your Nintendo Switch is not in CFW mode.  
+`sys-botbase only runs in CFW. Please check your "Current version:" and make sure you are in CFW mode.`  
+
+![System Version](https://user-images.githubusercontent.com/816502/172077426-0b635d21-da90-4ed8-827e-9da8ab978014.png)
+
+* The IP address of your Nintendo Switch might be wrong.  
+`You might have typed it wrong. Or the IP address has changed and you are unaware of it.`  
+
+![IP](https://user-images.githubusercontent.com/816502/172324094-795d7a00-1ea6-41b5-94b2-201e593a19bd.png)
+
+* Sys-botbase might have crashed and stopped working.  
+`Please try rebooting your Nintendo Switch. Then retry the connection. `
+
+* If you are on a vacation and using your Hotel's wifi network, they might have blocked the connection.  
+`You could set up your own wifi hotspot using your phone and connect both your Nintendo Switch and computer to it.`
+
+* Your firewall or antivirus software might have blocked the connection.  
+`Please try disabling them. Or look for a white-list or exclusion setting and add ACNHPokerCore to it.`
+
+***
