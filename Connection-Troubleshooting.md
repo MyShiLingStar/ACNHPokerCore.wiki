@@ -15,8 +15,8 @@ Here are a few things needed in order for ACNHPokerCore to work.
 
 ### B) Sys-botbase running properly on your Nintendo Switch that is running [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere) customized firmware.  
 
-* `Boot up your Nintendo Switch with custom firmware`
-* `Have the "Home" button of your connected Joy-Con light up indicating that sys-botbase is running.`  
+* `You need to boot up your Nintendo Switch in custom firmware mode for sys-botbase to work.`
+* `Having the "Home" button of your connected Joy-Con light up during boot. Indicating that sys-botbase is running.`  
 ![LED](https://user-images.githubusercontent.com/816502/172078166-d21caa5a-c50e-47ed-acae-18e970f88a94.gif)
 
 ***
