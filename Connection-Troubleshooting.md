@@ -12,9 +12,6 @@ Here are a few things needed in order for ACNHPokerCore to work.
 * `Decent enough signal strength without any random disconnecting for both your computer and Nintendo Switch. ` 
 * `Unique IP addresses for both your computer and Nintendo Switch that is inside the same Network.`
 * `An open TCP/IP port 6000 for the connection.`
-* `Firewall or antivirus software may block connection on port 6000.`
-* `Hotels' network may also block connection on port 6000.`
-* `If you are unsure, try setting up a network with your phone's Hotspot function and connect both your computer and Nintendo Switch to it.`
 
 ### B) Sys-botbase running properly on your Nintendo Switch that is running [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere) customized firmware.  
 
