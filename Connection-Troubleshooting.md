@@ -17,6 +17,7 @@ Here are a few things needed in order for ACNHPokerCore to work.
 
 * `You need to boot up your Nintendo Switch in custom firmware mode for sys-botbase to work.`
 * `Having the "Home" button of your connected Joy-Con light up during boot. Indicating that sys-botbase is running.`  
+
 ![LED](https://user-images.githubusercontent.com/816502/172078166-d21caa5a-c50e-47ed-acae-18e970f88a94.gif)
 
 ***
@@ -30,15 +31,16 @@ Here are a few things needed in order for ACNHPokerCore to work.
 ### D) USB-botbase running properly on your Nintendo Switch that is running [Atmosphère](https://github.com/Atmosphere-NX/Atmosphere) customized firmware.  
 
 * `Boot up your Nintendo Switch with custom firmware`
-* `Have the "Home" button of your connected Joy-Con light up indicating that USB-botbase is running.`  
+* `Having the "Home" button of your connected Joy-Con light up during boot. Indicating that USB-botbase is running.`  
 
 ![LED](https://user-images.githubusercontent.com/816502/172078166-d21caa5a-c50e-47ed-acae-18e970f88a94.gif)
 
 ### E) A correct libusbK driver is installed on your computer.
-* `Your Nintendo Switch needs to appear in [Device Manager] when power on and connected.`  
+* `Your Nintendo Switch needs to appear in Windows' [Device Manager] when power on and connected.`  
 
 ![Device Manager](https://user-images.githubusercontent.com/816502/172099694-521da70b-03e9-4b95-9316-6b3bc7ea7e49.png)
 ***
+
 ## Here is the most common connection error that you could get :  
   
 ### Unable to establish connection!
