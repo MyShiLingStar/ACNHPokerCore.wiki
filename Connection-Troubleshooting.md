@@ -1,5 +1,5 @@
-You are here most likely because you receive an error message when you try to connect ANCHPokerCore to your Nintendo Switch.  
-Or life is not daijoubu for you today.  
+You are here most likely because you receive an error message.
+Life is not daijoubu for you today.  
 
 Before you start troubleshooting, you should first understand that there are a few things needed in order for everything to work.  
 
@@ -36,7 +36,7 @@ Before you start troubleshooting, you should first understand that there are a f
 * `Have the "Home" button of your connected Joy-Con light up indicating that USB-botbase is running.`  
 ![LED](https://user-images.githubusercontent.com/816502/172078166-d21caa5a-c50e-47ed-acae-18e970f88a94.gif)
 
-### E) A correct libusbK driver installed on your computer.
+### E) A correct libusbK driver is installed on your computer.
 * `Your Nintendo Switch needs to appear in [Device Manager] when power on and connected.`  
 ![Device Manager](https://user-images.githubusercontent.com/816502/172099694-521da70b-03e9-4b95-9316-6b3bc7ea7e49.png)
 ***
