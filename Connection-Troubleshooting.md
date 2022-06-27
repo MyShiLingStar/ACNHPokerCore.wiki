@@ -1,6 +1,7 @@
 You are because you receive an error message. Life is not daijoubu for you today.  
 
-Before you start troubleshooting, you should first understand that there are a few things needed in order for everything to work.  
+Before you start troubleshooting, understanding what is needed will help you diagnose your problem faster.  
+Here are a few things needed in order for ACNHPokerCore to work.  
 
 ***
 
