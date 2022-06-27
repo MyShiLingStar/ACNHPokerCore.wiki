@@ -1,5 +1,4 @@
-You are here most likely because you receive an error message.
-Life is not daijoubu for you today.  
+You are because you receive an error message. Life is not daijoubu for you today.  
 
 Before you start troubleshooting, you should first understand that there are a few things needed in order for everything to work.  
 
