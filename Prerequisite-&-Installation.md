@@ -30,7 +30,7 @@ You might need to restart your PC after the installation.
 
 ***
 
-* **Download ACNHPokerCore from [HERE](https://berichan.github.io/GetNHSE/?org=MyShiLingStar&proj=ACNHPokerCore&projurl=https://github.com/MyShiLingStar/ACNHPokerCore) and unzip it**
+* **Download ACNHPokerCore from [HERE](https://myshilingstar.github.io/GetAzure/) and unzip it**
 
 ![file](https://user-images.githubusercontent.com/816502/172088223-ca2e6f7e-22d8-47d2-8f7b-d2bfc626f836.png)
 
