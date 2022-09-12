@@ -100,7 +100,7 @@ However, the data received seems to be incorrect.
 
 Here are the things that you should check first:  
 
-* You have not booted the game up.
+* You have not booted the game up.  
 `Please try to connect once your game has started.`
 
 * You are running an old version of the game.  
