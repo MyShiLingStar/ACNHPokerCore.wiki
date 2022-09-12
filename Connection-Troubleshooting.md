@@ -53,9 +53,9 @@ Here are the things that you should check first:
 `You might have typed it wrong. Or the IP address has changed and you are unaware of it.`  
 
 ![IP](https://user-images.githubusercontent.com/816502/172324094-795d7a00-1ea6-41b5-94b2-201e593a19bd.png)
-* You Nintendo Switch and computer are NOT on the same network.  
+* Your Nintendo Switch and computer are NOT on the same network.  
 `This might happen if your location has multiple access points.`  
-`Try redo all the wireless connection setting on both your Switch and computer. Make sure they are connecting to the same access point.`  
+`Try to redo all the wireless connection settings on both your Switch and computer. Make sure they are connecting to the same access point.`  
 
 * If you are on a vacation and using your Hotel's wifi network, they might have blocked the connection.  
 `You could set up your own wifi hotspot using your phone and connect both your Nintendo Switch and computer to it.`
@@ -99,6 +99,10 @@ This means the connection is successful. And sys-botbase is responding.
 However, the data received seems to be incorrect.  
 
 Here are the things that you should check first:  
+
+* You have not booted the game up.
+`Please try to connect once your game has started.`
+
 * You are running an old version of the game.  
 `ACNHPokerCore is usually updated to support the latest version of the game.`  
 `Please try to update the game version.`
