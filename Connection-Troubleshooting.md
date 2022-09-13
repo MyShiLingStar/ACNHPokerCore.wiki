@@ -46,7 +46,7 @@ Here are a few things needed in order for ACNHPokerCore to work.
 ### Unable to establish connection!
 ![Error1](https://user-images.githubusercontent.com/816502/175473083-1f2e5fdc-ff7b-4cab-b74e-e00795bda23a.png)  
 This is a general connection error. It means the connection is unsuccessful.  
-`It usually means part A) is not working.`
+`It means part A) is not working.`
 
 Here are the things that you should check first:  
 * The IP address of your Nintendo Switch might be wrong.  
@@ -69,11 +69,11 @@ Here are the things that you should check first:
 ![Error2](https://user-images.githubusercontent.com/816502/175474273-d06792ab-8958-45c8-bf0e-0e0b6bb81adb.png)  
 This is an error for sys-botbase not functioning.  
 It means the connection seems to be successful. But sys-botbase is not responding.  
-`It usually means part B) is not working.`
+`It means part B) is not working.`
 
 Here are the things that you should check first:  
 * Your Nintendo Switch is not in CFW mode.  
-`sys-botbase only runs in CFW. Please check your "Current version:" and make sure you are in CFW mode.`  
+`Sys-botbase only runs in CFW. Please check your "Current version:" and make sure you are in CFW mode.`  
 
 ![System Version](https://user-images.githubusercontent.com/816502/172077426-0b635d21-da90-4ed8-827e-9da8ab978014.png)
 
@@ -95,7 +95,7 @@ Here are the things that you should check first:
 
 ### Sys-botbase validation
 ![Error3](https://user-images.githubusercontent.com/816502/175875098-f4537328-2069-4001-bee4-111e681fa8f4.png)  
-This means the connection is successful. And sys-botbase is responding.  
+This means the connection is successful. And Sys-botbase is responding.  
 However, the data received seems to be incorrect.  
 
 Here are the things that you should check first:  
@@ -107,7 +107,7 @@ Here are the things that you should check first:
 `ACNHPokerCore is usually updated to support the latest version of the game.`  
 `Please try to update the game version.`
 
-* You have another cheat or mod installed that interferes with sys-botbase.  
+* You have another cheat or mod installed that interferes with Sys-botbase.  
 `Please try holding down the "L" button on your Joy-con while booting up the game.`  
 
 * Sys-botbase might have crashed and stopped working.  
