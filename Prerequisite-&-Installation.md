@@ -20,10 +20,9 @@ If the installation is successful, you should see the **Home button** of your co
 This indicates sys-botbase or USB-botbase is running.
 ***  
 # On your PC
-* **You will need to download and install the x64 .NET 5.0 Desktop Runtime from [Microsoft](https://dotnet.microsoft.com/en-us/download/dotnet/5.0/runtime)**
+* **You will need to download and install the x64 .NET 7.0 Desktop Runtime from [Microsoft](https://aka.ms/dotnet-core-applaunch?framework=Microsoft.WindowsDesktop.App&framework_version=7.0.0&arch=x64&rid=win10-x64&gui=true)**
 
-![.NET](https://user-images.githubusercontent.com/816502/172087333-eabf5e59-6c13-4290-82b5-4db2f3657683.png)
-![Install](https://user-images.githubusercontent.com/816502/172087528-e78c9a6a-0896-4065-8fef-dc526a7d588b.png)
+![Install](https://github.com/MyShiLingStar/ACNHPokerCore/assets/816502/7db3e40a-3e7d-4be6-ba63-4bb555af4215)
 
 Please make sure it is the **Desktop Runtime** that you are installing.  
 You might need to restart your PC after the installation.
